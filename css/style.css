@@ -1,0 +1,128 @@
+@charset "UTF-8";
+
+/* ==================================
+全体に働きかける '※'
+================================== */
+* {
+    box-sizing: border-box;
+  }
+
+/* ==================================
+基本の設定
+================================== */
+body {
+    margin: auto;
+    font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", sans-serif;
+    font-family: Georgia, serif;
+    color: #000000;
+    line-height: 1.8;
+    background-image: url(../img/\ -7.jpg);
+    background-size: contain;
+    
+    
+  }
+  img {
+    max-width: 100%;
+  }
+
+/* ==================================
+各ボックスの設定
+================================== */
+
+
+.wrapper {
+  position: static;
+  top: auto;
+  left: auto;
+  transform: translateX(230px)  translateY(100px);
+  width: 960px;
+  line-height: 1.8;
+  text-align: center;
+  font-weight: bold ;
+  background-color: rgba(250, 128, 27, 0.835);
+  box-shadow: 0 0 10px #000000;
+    
+  }
+  .bf-blur { backdrop-filter: blur(5px); }
+
+  /* ヘッダーエリア */
+  .header {
+    width: 900px 900px;
+    /* height: 300px; */
+  }
+  .header h1 {
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+  }
+  .header img {
+    /* 画像下隙間なくす */
+    display: block;
+    
+
+  }
+  
+  /* コンテンツエリア */
+  .contents-wrapper {
+    /* margin-top: 60px; */
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  /* メインエリア */
+  .main-contents {
+    width: 600px;
+  }
+  .content {
+    margin-top: 40px;
+    margin-bottom: 10px;
+  }
+  .content h2 {
+    font-size: 22px;
+    padding: 10px;
+    border-bottom: 1px dashed #000000;
+    border-left: 8px solid #000000;
+  }
+  .content p {
+    font-size: 16px;
+  }
+  
+  /* サイドエリア */
+  .aside-contents {
+    width: 280px;
+    margin-top: 57px;
+  }
+  .aside-contents h3 {
+    font-size: 18px;
+    margin: 0;
+    padding-bottom: 10px;
+    color: #000000;
+    border-bottom: 1px solid #000000;
+  }
+  .aside-contents p {
+    font-size: 16px;
+  }
+  .aside-contents ul {
+    margin-bottom: 30px;
+  }
+  
+  /* フッターエリア */
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    height: 200px;
+    background: #ff7b00;
+    text-align: center;
+  }
+  .footer small {
+    color: #000000;
+  }
+
+
+
+/* ==================================
+色、文字サイズ
+================================== */
